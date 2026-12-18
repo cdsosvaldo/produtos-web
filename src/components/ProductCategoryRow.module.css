@@ -1,0 +1,14 @@
+.categoryRow {
+  background: #f1f5f9;
+}
+
+.categoryCell {
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand);
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
